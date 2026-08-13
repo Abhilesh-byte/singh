@@ -1,0 +1,12 @@
+div{
+    background-color: rgb(216, 211, 166);
+    width: 400px;
+    height: 200px;
+    padding: 40px;
+    margin: 40px;
+    font-family: "Arial Black", serif;
+    font-size: 28px;
+    text-align: center;
+    color: cadetblue;
+    font-weight: inherit;
+}
