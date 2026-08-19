@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Array_problem/Array_problem.iml" filepath="$PROJECT_DIR$/Array_problem/Array_problem.iml" />
+      <module fileurl="file://$PROJECT_DIR$/BitWise_Operator/BitWise_Operator.iml" filepath="$PROJECT_DIR$/BitWise_Operator/BitWise_Operator.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Love.iml" filepath="$PROJECT_DIR$/.idea/Love.iml" />
+      <module fileurl="file://$PROJECT_DIR$/javaFrmaWork/javaFrmaWork.iml" filepath="$PROJECT_DIR$/javaFrmaWork/javaFrmaWork.iml" />
+    </modules>
+  </component>
+</project>
